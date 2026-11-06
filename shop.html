@@ -198,6 +198,8 @@ const IMG={"brustorden": "/bilder/shop/brustorden.webp", "fliege": "/bilder/shop
 const EMPFAENGER = 'timo@kkv-2012.de'; // nur für die Vorschau; echte Empfänger stehen in Netlify je Formular
 const KOPF = Array.from({length:25},(_,i)=>(40+i)+' cm');
 const GROESSEN = ['XS','S','M','L','XL','XXL','3XL','4XL','5XL','6XL'];
+const JACKE_GROESSEN = ['S','M','L','XL','XXL','3XL','4XL'];
+const JACKE_KINDER = ['128','140','152','164'];
 const SHOP = [
  {gruppe:'polos', titel:'Polos', text:'Schwarzes Polo für Damen und Herren, immer mit Vereinslogo, deinem Namen und KKV-Schriftzug. Bei mehreren Polos gibst du je Polo Größe und Namen an.', artikel:[
    {id:'polo-herren', name:'Polo schwarz Herren', preis:38, bilder:['polo-vorne','polo-hinten'], proStueck:true,
@@ -222,10 +224,13 @@ const SHOP = [
    {id:'schal-logo', name:'Schal mit Logo', preis:15, bilder:['schal-logo']},
    {id:'fliege', name:'Lila Fliege', preis:12, bilder:['fliege'], desc:'Lila Satin-Fliege für das Ornat.'}
  ]},
- {gruppe:'jacken', titel:'Jacken', text:'Wattierte Winterjacke in Grau, immer mit Vereinslogo, deinem Namen und KKV-Motiv. Bei mehreren Jacken gibst du je Jacke Größe und Namen an.', artikel:[
-   {id:'jacke', name:'Winterjacke grau', preis:null, bilder:['jacke-vorne','jacke-hinten'], proStueck:true, wide:true, bald:true,
+ {gruppe:'jacken', titel:'Jacken', text:'Wattierte Winterjacke in Grau für Erwachsene und Kinder, immer mit Vereinslogo, deinem Namen und KKV-Motiv. Bei mehreren Jacken gibst du je Jacke Größe und Namen an.', artikel:[
+   {id:'jacke', name:'Winterjacke grau Erwachsene', preis:75, bilder:['jacke-vorne','jacke-hinten'], proStueck:true,
     desc:'Gesamtpreis inklusive Veredelung: Vereinslogo auf der linken Brust, dein Name darunter und KKV-Motiv mit #DorfMetK auf dem Rücken.',
-    felder:[{k:'Größe', werte:GROESSEN, pflicht:true},{k:'Name', pflicht:true}]}
+    felder:[{k:'Größe', werte:JACKE_GROESSEN, pflicht:true},{k:'Name', pflicht:true}]},
+   {id:'jacke-kinder', name:'Winterjacke grau Kinder', preis:75, bilder:['jacke-vorne','jacke-hinten'], proStueck:true,
+    desc:'Gesamtpreis inklusive Veredelung: Vereinslogo auf der linken Brust, dein Name darunter und KKV-Motiv mit #DorfMetK auf dem Rücken.',
+    felder:[{k:'Größe', werte:JACKE_KINDER, pflicht:true},{k:'Name', pflicht:true}]}
  ]}
 ];
 /* ============================================================ */
